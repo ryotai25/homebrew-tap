@@ -3,8 +3,12 @@
 Homebrew casks by ryotai25.
 
 ```sh
-brew install --cask ryotai25/tap/nosignal
+brew tap ryotai25/tap
+brew trust ryotai25/tap
+brew install --cask nosignal
 ```
+
+Homebrew loads casks from a third-party tap only after you trust it.
 
 | Cask | Description |
 | --- | --- |
