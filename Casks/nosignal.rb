@@ -1,6 +1,6 @@
 cask "nosignal" do
-  version "0.3.2"
-  sha256 "0e25b9fdd15b973b2c878a8f4fa72438a6013daddf555edef7e65c75c02b2837"
+  version "0.4.0"
+  sha256 "a335c939a5f1af7331a98ee9185f86f95f7c06d83bcbf180b09fd0e9c9a124ed"
 
   url "https://github.com/ryotai25/NoSignal/releases/download/v#{version}/NoSignal.zip"
   name "NoSignal"
